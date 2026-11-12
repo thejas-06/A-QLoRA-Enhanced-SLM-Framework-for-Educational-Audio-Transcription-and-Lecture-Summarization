@@ -1,0 +1,387 @@
+{
+  "rows": 49,
+  "unique_sources": 35,
+  "source_counts": {
+    "lXLBTBBil2U": 15,
+    "HtSuA80QTyo": 1,
+    "Zc54gFhdpLA": 1,
+    "B7hVxCmfPtM": 1,
+    "jGwO_UgTS7I": 1,
+    "UzxYlbK2c7E": 1,
+    "jjqgP9dpD1k": 1,
+    "kCc8FmEb1nY": 1,
+    "L3LMbpZIKhQ": 1,
+    "8rXD5-xhemo": 1,
+    "rmVRLeJRkl4": 1,
+    "QDX-1M5Nj7s": 1,
+    "cKxRvEZd3Mw": 1,
+    "tIeHLnjs5U8": 1,
+    "h0e2HAPTGF4": 1,
+    "4b4MUYve_U8": 1,
+    "het9HFqo1TQ": 1,
+    "iZTeva0WSTQ": 1,
+    "nt63k3bfXS0": 1,
+    "lDwow4aOrtg": 1,
+    "8NYoQiRANpg": 1,
+    "rjbkWSTjHzM": 1,
+    "iVOxMcumR4A": 1,
+    "wr9gUr-eWdA": 1,
+    "MfIjxPh6Pys": 1,
+    "zUazLXZZA2U": 1,
+    "ORrStCArmP4": 1,
+    "rVfZHWTwXSA": 1,
+    "tw6cmL5STuY": 1,
+    "dyb_cFywuik": 1,
+    "YQA9lLdLig8": 1,
+    "d5gaWTo6kDM": 1,
+    "QFu5nuc-S0s": 1,
+    "0rt2CsEQv6U": 1,
+    "pLhPQynL0tY": 1
+  },
+  "warning": "All rows were used by the saved adapter. None are held-out evaluation data.",
+  "records": [
+    {
+      "id": "legacy-001",
+      "source_id": "lXLBTBBil2U",
+      "input_sha256": "e1f1099bb607089f01f11e178f3e34372a8029bc4eac34c04dcd47109b65b39e",
+      "split": "legacy_training",
+      "words": 480
+    },
+    {
+      "id": "legacy-002",
+      "source_id": "lXLBTBBil2U",
+      "input_sha256": "37c333204e2bb13031adbdea849001ba4ca8c8bf868f0dfd870070db5121a899",
+      "split": "legacy_training",
+      "words": 489
+    },
+    {
+      "id": "legacy-003",
+      "source_id": "lXLBTBBil2U",
+      "input_sha256": "c490b00c557848423d3e8ce51efa9a5ae699b30efef8a9d4ac3580b7689f8dd0",
+      "split": "legacy_training",
+      "words": 490
+    },
+    {
+      "id": "legacy-004",
+      "source_id": "lXLBTBBil2U",
+      "input_sha256": "19862cf557581c29037ff987cdc10544aafddfc439b2168866635883f53405dc",
+      "split": "legacy_training",
+      "words": 476
+    },
+    {
+      "id": "legacy-005",
+      "source_id": "lXLBTBBil2U",
+      "input_sha256": "68cb09cc8e2f56726c53b0513e353fc81dfc158019376cc98f6f06e0b0efdfe4",
+      "split": "legacy_training",
+      "words": 491
+    },
+    {
+      "id": "legacy-006",
+      "source_id": "lXLBTBBil2U",
+      "input_sha256": "084184d92556a95afa51696a7fad86cd67f7aec7ef563479c1eb5a7680390236",
+      "split": "legacy_training",
+      "words": 480
+    },
+    {
+      "id": "legacy-007",
+      "source_id": "lXLBTBBil2U",
+      "input_sha256": "25c2db1912e687adc75f15b75b31ab91e5b1267e791ad260077925fa73b94cb6",
+      "split": "legacy_training",
+      "words": 485
+    },
+    {
+      "id": "legacy-008",
+      "source_id": "lXLBTBBil2U",
+      "input_sha256": "e9631a0fa04432eeb94e52a9d8680748263a8cbd77891f3bb7a10534b544be5a",
+      "split": "legacy_training",
+      "words": 495
+    },
+    {
+      "id": "legacy-009",
+      "source_id": "lXLBTBBil2U",
+      "input_sha256": "9f3df99d65598e75659fc6ecb2c0cd5924def2070e351b3337ad503a913c8e0b",
+      "split": "legacy_training",
+      "words": 494
+    },
+    {
+      "id": "legacy-010",
+      "source_id": "lXLBTBBil2U",
+      "input_sha256": "d1931da6e20cebf399fc6d626870b6bc127b0926785f68108f2a70ef5d29916c",
+      "split": "legacy_training",
+      "words": 476
+    },
+    {
+      "id": "legacy-011",
+      "source_id": "lXLBTBBil2U",
+      "input_sha256": "4953bebb679f724e64ecd7244907d4359ae736f681cc55e0d4e3281d423a3c3d",
+      "split": "legacy_training",
+      "words": 494
+    },
+    {
+      "id": "legacy-012",
+      "source_id": "lXLBTBBil2U",
+      "input_sha256": "e21930ce37f37d3a4ccb3cbda633b50df3a90a71013c6b567eab38bb19140a23",
+      "split": "legacy_training",
+      "words": 486
+    },
+    {
+      "id": "legacy-013",
+      "source_id": "lXLBTBBil2U",
+      "input_sha256": "c51f1f9d6838a5b7d30e585c2f3b668bd378e3419fbb5931541ca435e04bc3c7",
+      "split": "legacy_training",
+      "words": 488
+    },
+    {
+      "id": "legacy-014",
+      "source_id": "lXLBTBBil2U",
+      "input_sha256": "90d4becbf29760df2d849e84372cfa09879e53c739994040cfba56ba4b4dad70",
+      "split": "legacy_training",
+      "words": 489
+    },
+    {
+      "id": "legacy-015",
+      "source_id": "lXLBTBBil2U",
+      "input_sha256": "a6ed2ee81dfe5aae5bb1c87275b8ffd53f8a9136892257e80ec1b03cd6e4a8db",
+      "split": "legacy_training",
+      "words": 474
+    },
+    {
+      "id": "legacy-016",
+      "source_id": "HtSuA80QTyo",
+      "input_sha256": "b7a6f8e317cbe02c7c328c1cc2860e1520151822ee9c1fd6e05ce13a65133dd9",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-017",
+      "source_id": "Zc54gFhdpLA",
+      "input_sha256": "d3e61e9799f98eb213526ceb73b66b080f5a2cc831735201e65e6b50841e5eb8",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-018",
+      "source_id": "B7hVxCmfPtM",
+      "input_sha256": "93b566d5b02de44201cba38c302891bb2197bd4116f0a689fd6f2e516ccf44b5",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-019",
+      "source_id": "jGwO_UgTS7I",
+      "input_sha256": "f60e46daf74202c7770b54bab379d7b7d0579d093e09c44fd642c756b5eda4dd",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-020",
+      "source_id": "UzxYlbK2c7E",
+      "input_sha256": "c1f441ee960cc2e4f6900492068e62285c704ffbb88ef583a587b83f146a68d8",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-021",
+      "source_id": "jjqgP9dpD1k",
+      "input_sha256": "00dc156b416299d7225bafe541fe87e146a8c56b23659f0b4a1c169ee2f47bea",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-022",
+      "source_id": "kCc8FmEb1nY",
+      "input_sha256": "8a9068bda751fabf8c844aad7dd4698ae243e53dbda09941165da619fbf84cec",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-023",
+      "source_id": "L3LMbpZIKhQ",
+      "input_sha256": "3e93c96d313ba8f04a08f90e51b50dcf4327018f1ce158dcb6a65e997c3b6a2b",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-024",
+      "source_id": "8rXD5-xhemo",
+      "input_sha256": "8b28a725db1dc186720f0a4e4341332605b73867d1cb5114811b44dcf18a2450",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-025",
+      "source_id": "rmVRLeJRkl4",
+      "input_sha256": "9afad6896a2ea32c821c2cb92fbf4ad6525fe47119a45a20966030bbec85614e",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-026",
+      "source_id": "QDX-1M5Nj7s",
+      "input_sha256": "691ba73d12f02e815f69000e839f86a967ad6f724e46bf71eb84332910c92aa5",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-027",
+      "source_id": "cKxRvEZd3Mw",
+      "input_sha256": "6a4ff1628cc4aa1aa5da3fd41af81c983bc40f96d8941daf4184a2a4f81580d1",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-028",
+      "source_id": "tIeHLnjs5U8",
+      "input_sha256": "49c4d5f40ffdfc9f31d3f85add8e92e22f9dbbac0f4a03725d663e7d09a1311e",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-029",
+      "source_id": "h0e2HAPTGF4",
+      "input_sha256": "ce23a18a395545ec12bc3c9eb0c2df012a232d1716c9b084160c34caccb20942",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-030",
+      "source_id": "4b4MUYve_U8",
+      "input_sha256": "e04efe19db32e3a3b8c79a82a785b9f4e271989ca356bea9f7e18c1aa4bde177",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-031",
+      "source_id": "het9HFqo1TQ",
+      "input_sha256": "4070f213dd68d9d2d6de849bb2aadc8509f9a0d788a473e392cac59c9eba8733",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-032",
+      "source_id": "iZTeva0WSTQ",
+      "input_sha256": "2522f47f247e67da71e71b569335ef73a52371b37bd19c5961d074e4c10e8f7a",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-033",
+      "source_id": "nt63k3bfXS0",
+      "input_sha256": "8cf4ec6f354dc3f0fb1eab758d50ca9e8cb94d7a8b261b56d2255dc7922f3da3",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-034",
+      "source_id": "lDwow4aOrtg",
+      "input_sha256": "08730acf395ca5ab4aff90f83018e34116bc1cd31831271dabd34145b07a8b89",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-035",
+      "source_id": "8NYoQiRANpg",
+      "input_sha256": "7906390bd3e2b9d531c818ff1cf069d4264e1ded993d41a462e36469ac299be4",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-036",
+      "source_id": "rjbkWSTjHzM",
+      "input_sha256": "7dec874053cef616b220741dc40ca41d3a304d52ba350247ea37955019aab17d",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-037",
+      "source_id": "iVOxMcumR4A",
+      "input_sha256": "602ff92fb190b42ed63005f1499323720983ee6a070cfda2f963fdfe1a595cd7",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-038",
+      "source_id": "wr9gUr-eWdA",
+      "input_sha256": "9758ba4032d1ff932c21030b886fc48175a2447cc523bbc88ec9b4650ad3ac31",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-039",
+      "source_id": "MfIjxPh6Pys",
+      "input_sha256": "bf4584f77523c95a7b9e7381dd80bfb1a7abb29a215986cee11a387d24eac901",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-040",
+      "source_id": "zUazLXZZA2U",
+      "input_sha256": "ebcee2e19809e1eef778ee353ba9c63611b340e01dcf35cfc38953f039ccb018",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-041",
+      "source_id": "ORrStCArmP4",
+      "input_sha256": "03526f02fe914f5ff8c3c6876977bb652754c70705c801f56241f3a70b50f842",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-042",
+      "source_id": "rVfZHWTwXSA",
+      "input_sha256": "5ba9fb796d2d2d84d678b82defbca41ff0e9c24a2fcbb8ee1e16520df373803e",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-043",
+      "source_id": "tw6cmL5STuY",
+      "input_sha256": "81cca45b18af46f5e28e54d78d4432682c27e323d49b7112b74304462a332cb8",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-044",
+      "source_id": "dyb_cFywuik",
+      "input_sha256": "64ef569b29900c7800f1797c6eea1b0c2e66b9eb4e6d580854d53395430ff9a9",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-045",
+      "source_id": "YQA9lLdLig8",
+      "input_sha256": "a2e3692cabd0faa33971401cf7e2a2beaa9ae14f629acaccc948148c0eac1e08",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-046",
+      "source_id": "d5gaWTo6kDM",
+      "input_sha256": "64991e09b5eac4027d5ef7d61b9af4c9b674f83996fe8e5b35cf1d897f6bf78c",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-047",
+      "source_id": "QFu5nuc-S0s",
+      "input_sha256": "6ead023d75126abf61ff5111e0a68e6502419981feac83c544ea94e637c95b7a",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-048",
+      "source_id": "0rt2CsEQv6U",
+      "input_sha256": "49896149a8be41d12843c0edc56d9c09ca7c76e10b2362b260ddd982b7be70b2",
+      "split": "legacy_training",
+      "words": 1000
+    },
+    {
+      "id": "legacy-049",
+      "source_id": "pLhPQynL0tY",
+      "input_sha256": "352291f4880a013452f7258d8a1a6a2857574eb08bf68b3d896be62b4d6f34f9",
+      "split": "legacy_training",
+      "words": 1000
+    }
+  ]
+}

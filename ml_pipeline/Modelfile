@@ -1,0 +1,14 @@
+# Import the merged Gemma 2 export from kaggle_adapter_evaluation.ipynb.
+# Place custom-gemma-merged/ beside this file. It must contain full base+adapter weights.
+# ollama create lecture-gemma2-qlora -f ml_pipeline/Modelfile --quantize q4_K_M
+FROM ./custom-gemma-merged
+PARAMETER temperature 0
+PARAMETER repeat_penalty 1.15
+PARAMETER num_ctx 4096
+# Explicit Gemma 2 chat formatting: Safetensors import may default to raw prompts.
+TEMPLATE """<start_of_turn>user
+{{ if .System }}{{ .System }} {{ end }}{{ .Prompt }}<end_of_turn>
+<start_of_turn>model
+{{ .Response }}<end_of_turn>"""
+PARAMETER stop "<start_of_turn>"
+PARAMETER stop "<end_of_turn>"
