@@ -1,0 +1,18 @@
+# Audio capture and local transcription
+faster-whisper==1.1.0
+sounddevice==0.5.1
+soundfile==0.13.1
+numpy==2.2.3
+tokenizers==0.22.2
+
+# Inference client, configuration and lecture storage
+requests==2.32.3
+python-dotenv==1.1.0
+mysql-connector-python==9.7.0
+
+# Local web studio and legacy Streamlit interface
+tornado>=6.5.4,<7
+streamlit==1.43.2
+
+# PDF export
+fpdf2==2.8.3
