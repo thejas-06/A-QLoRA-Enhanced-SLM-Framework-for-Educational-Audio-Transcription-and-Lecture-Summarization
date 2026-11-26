@@ -1,0 +1,8 @@
+[server]
+# Use "poll" instead of default watcher to avoid conflicts with
+# PyTorch's torch.classes module that faster-whisper pulls in
+fileWatcherType = "none"
+
+[theme]
+# Base Streamlit theme — fine-grained overrides are in styles/theme.css
+base = "dark"
