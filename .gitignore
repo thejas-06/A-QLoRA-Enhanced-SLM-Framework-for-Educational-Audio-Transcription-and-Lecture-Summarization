@@ -1,0 +1,72 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+
+# ===== Virtual Environment =====
+venv/
+.venv/
+
+# ===== Secrets =====
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== OS =====
+Thumbs.db
+.DS_Store
+
+# ===== Project Outputs =====
+outputs/
+*.db
+ml_pipeline/custom-gemma-merged/
+ml_pipeline/custom-gemma-summarizer/
+ml_pipeline/custom-gemma-summarizer.zip
+*.safetensors
+*.gguf
+*.log
+*.sql.gz
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Locally collected lecture material and private training pairs
+/tests/fixtures/
+/ml_pipeline/engineering_dataset.jsonl
+/ml_pipeline/raw_transcripts.json
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.webm
+*.flac
+*.ogg
+
+# Local submission material, research PDFs and project working notes
+/docs/academic/
+/docs/proposals/
+/docs/templates/
+/docs/analysis/
+/docs/User_Prompt.txt
+/docs/PROJECT_LOG.md
+/docs/MAJOR_PROJECT_STRATEGY.md
+/docs/MILESTONE_1.md
+/docs/RECORDING_REVIEW_20261101.md
+/docs/ALIAS_LATENCY_REVIEW_20261105.md
+/ml_pipeline/diagnostics/
