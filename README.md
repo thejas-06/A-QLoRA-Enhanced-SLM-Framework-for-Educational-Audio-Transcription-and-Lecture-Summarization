@@ -26,10 +26,11 @@ py -3.11 -m venv venv
 .\venv\Scripts\python.exe -m tools.setup_folio_mysql
 ```
 
-Start Ollama if necessary with `ollama serve`. During connected setup, install the default summarizer and cache Whisper for offline transcription.
+Start Ollama if necessary with `ollama serve`. During connected setup, install the default summarizer, cache the pinned Gemma tokenizer for prompt sizing, and cache Whisper for offline transcription. Run the tokenizer setup before the regression suite as well. It verifies the local file against a SHA-256 digest.
 
 ```powershell
 ollama pull gemma4:e2b-it-q4_K_M
+.\venv\Scripts\python.exe -m ml_pipeline.cache_summary_tokenizer
 .\venv\Scripts\python.exe -c "from faster_whisper import WhisperModel; WhisperModel('large-v3-turbo', device='cpu', compute_type='int8')"
 ```
 
